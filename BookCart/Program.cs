@@ -43,6 +43,9 @@ builder.Services.AddSwaggerGen(c =>
 
 // Add Service injection here
 builder.Services.AddTransient<IBookService, BookDataAccessLayer>();
+builder.Services.AddTransient<IBookCatalogService, BookDataAccessLayer>();
+builder.Services.AddTransient<ICartBookReader, BookDataAccessLayer>();
+builder.Services.AddTransient<IWishlistBookReader, BookDataAccessLayer>();
 builder.Services.AddTransient<ICartService, CartDataAccessLayer>();
 builder.Services.AddTransient<IOrderService, OrderDataAccessLayer>();
 builder.Services.AddTransient<IUserService, UserDataAccessLayer>();

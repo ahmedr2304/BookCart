@@ -12,11 +12,11 @@ namespace BookCart.Controllers
     public class BookController : Controller
     {
         readonly IWebHostEnvironment _hostingEnvironment;
-        readonly IBookService _bookService;
+        readonly IBookCatalogService _bookService;
         readonly IConfiguration _config;
         readonly string coverImageFolderPath = string.Empty;
 
-        public BookController(IConfiguration config, IWebHostEnvironment hostingEnvironment, IBookService bookService)
+        public BookController(IConfiguration config, IWebHostEnvironment hostingEnvironment, IBookCatalogService bookService)
         {
             _config = config ?? throw new ArgumentNullException(nameof(config));
             _bookService = bookService ?? throw new ArgumentNullException(nameof(bookService));
