@@ -6,10 +6,10 @@ using Microsoft.AspNetCore.Mvc;
 namespace BookCart.Controllers
 {
     [Route("api/[controller]")]
-    public class WishlistController(IWishlistService wishlistService, IBookService bookService, IUserService userService) : Controller
+    public class WishlistController(IWishlistService wishlistService, IWishlistBookReader bookService, IUserService userService) : Controller
     {
         readonly IWishlistService _wishlistService = wishlistService;
-        readonly IBookService _bookService = bookService;
+        readonly IWishlistBookReader _bookService = bookService;
         readonly IUserService _userService = userService;
 
         /// <summary>
